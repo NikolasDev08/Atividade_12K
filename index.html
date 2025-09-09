@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Resumo de CSS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Resumo de CSS</h1>
+    <nav>
+      <a href="#cascata">Cascata</a>
+      <a href="#especificidade">Especificidade</a>
+      <a href="#combinacoes">Combinações</a>
+      <a href="#pseudo">Pseudo-classes</a>
+      <a href="#display">Display</a>
+      <a href="#elementos">Elementos</a>
+      <a href="#caixa">Caixa</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="cascata">
+      <h2>Regra da Cascata</h2>
+      <p>Define qual regra tem prioridade: origem, especificidade e ordem de declaração.</p>
+    </section>
+
+    <section id="especificidade">
+      <h2>Especificidade</h2>
+      <ul>
+        <li>Tag → menos específica</li>
+        <li>Classe → média</li>
+        <li>ID → mais específica</li>
+      </ul>
+    </section>
+
+    <section id="combinacoes">
+      <h2>Combinação de seletores</h2>
+      <p><span class="destaque">.primeiro h1</span> → Seleciona qualquer h1 dentro de .primeiro</p>
+      <p><span class="destaque">.primeira > h1</span> → Seleciona h1 filho direto</p>
+      <p><span class="destaque">.primeira h1 + h1</span> → Seleciona h1 logo após outro h1</p>
+    </section>
+
+    <section id="pseudo">
+      <h2>Pseudo-classes</h2>
+      <ul>
+        <li>:first-child</li>
+        <li>:last-child</li>
+        <li>:nth-child(n)</li>
+        <li>:nth-of-type(n)</li>
+      </ul>
+    </section>
+
+    <section id="display">
+      <h2>Display inline vs block</h2>
+      <p>Inline não quebra linha e não aceita largura/altura. Block quebra linha e aceita.</p>
+    </section>
+
+    <section id="elementos">
+      <h2>Elementos padrão</h2>
+      <p><strong>Inline:</strong> span, a, strong, em, img</p>
+      <p><strong>Block:</strong> div, p, h1-h6, header, main, section</p>
+    </section>
+
+    <section id="caixa">
+      <h2>Caixa (margin, padding, border, box-sizing)</h2>
+      <p>Margin = fora, Padding = dentro, Border = linha.</p>
+      <p>Shorthand: 1, 2, 3 ou 4 valores.</p>
+      <p>Box-sizing: border-box → inclui padding e border no tamanho.</p>
+    </section>
+  </main>
+</body>
+</html>

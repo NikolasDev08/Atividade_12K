@@ -1,0 +1,41 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Layout */
+  header, nav, main, section {
+    padding: 20px;
+  }
+  
+  /* Header */
+  header {
+    background: #333;
+    color: white;
+  }
+  
+  nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+  }
+  
+  /* Seções */
+  section {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+  }
+  
+  /* Destaque */
+  .destaque {
+    color: darkblue;
+    font-weight: bold;
+  }
+  
